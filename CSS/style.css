@@ -155,6 +155,10 @@ hr {
     text-decoration: none;
 }
 
+.footer-link:hover {
+    color: #eaf6f6;
+}
+
 .copyright {
     color: #eaf6f6;
     font-family: 'Montserrat', sans-serif;
